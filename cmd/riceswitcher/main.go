@@ -1,7 +1,6 @@
 package main
 
 import (
-	"embed"
 	"fmt"
 	"os"
 	"path/filepath"
@@ -27,9 +26,6 @@ Paths:
   State:       ~/.config/rice/state.json
   Wallpapers:  ~/Pictures/wallpapers/
 `
-
-//go:embed themes/*
-var embeddedThemes embed.FS
 
 func main() {
 	os.Exit(run(os.Args[1:]))
