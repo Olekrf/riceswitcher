@@ -11,8 +11,8 @@ import (
 	"strings"
 	"testing"
 
-	"riceswitcher/internal/config"
-	"riceswitcher/internal/theme"
+	"github.com/Olekrf/riceswitcher/internal/config"
+	"github.com/Olekrf/riceswitcher/internal/theme"
 )
 
 type recordedCmd struct {

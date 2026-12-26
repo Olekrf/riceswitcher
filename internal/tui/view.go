@@ -7,7 +7,7 @@ import (
 
 	"github.com/charmbracelet/lipgloss"
 
-	"riceswitcher/internal/theme"
+	"github.com/Olekrf/riceswitcher/internal/theme"
 )
 
 // View renders the complete riceswitcher TUI.

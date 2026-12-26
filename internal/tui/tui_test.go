@@ -11,9 +11,9 @@ import (
 
 	tea "github.com/charmbracelet/bubbletea"
 
-	"riceswitcher/internal/apply"
-	"riceswitcher/internal/config"
-	"riceswitcher/internal/theme"
+	"github.com/Olekrf/riceswitcher/internal/apply"
+	"github.com/Olekrf/riceswitcher/internal/config"
+	"github.com/Olekrf/riceswitcher/internal/theme"
 )
 
 type noopRunner struct {

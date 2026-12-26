@@ -12,9 +12,9 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	_ "golang.org/x/image/webp"
 
-	"riceswitcher/internal/apply"
-	"riceswitcher/internal/config"
-	"riceswitcher/internal/theme"
+	"github.com/Olekrf/riceswitcher/internal/apply"
+	"github.com/Olekrf/riceswitcher/internal/config"
+	"github.com/Olekrf/riceswitcher/internal/theme"
 )
 
 type tabKind int

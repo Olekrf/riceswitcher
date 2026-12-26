@@ -6,8 +6,8 @@ import (
 	"os"
 	"strings"
 
-	"riceswitcher/internal/config"
-	"riceswitcher/internal/theme"
+	"github.com/Olekrf/riceswitcher/internal/config"
+	"github.com/Olekrf/riceswitcher/internal/theme"
 )
 
 // UpdateMakoConfig updates background-color, text-color, and border-color in the global

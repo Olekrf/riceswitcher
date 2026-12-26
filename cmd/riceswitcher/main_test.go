@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"riceswitcher/internal/config"
+	"github.com/Olekrf/riceswitcher/internal/config"
 )
 
 func writeCLITestWallpaper(t *testing.T, path string) {

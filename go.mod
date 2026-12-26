@@ -1,4 +1,4 @@
-module riceswitcher
+module github.com/Olekrf/riceswitcher
 
 go 1.24
 

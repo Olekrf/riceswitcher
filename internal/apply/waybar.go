@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"strings"
 
-	"riceswitcher/internal/config"
-	"riceswitcher/internal/theme"
+	"github.com/Olekrf/riceswitcher/internal/config"
+	"github.com/Olekrf/riceswitcher/internal/theme"
 )
 
 // RenderWaybarColors formats ~/.config/waybar/colors.css with @define-color variables.

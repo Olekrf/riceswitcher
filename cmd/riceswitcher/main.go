@@ -5,10 +5,10 @@ import (
 	"os"
 	"path/filepath"
 
-	"riceswitcher/internal/apply"
-	"riceswitcher/internal/config"
-	"riceswitcher/internal/theme"
-	"riceswitcher/internal/tui"
+	"github.com/Olekrf/riceswitcher/internal/apply"
+	"github.com/Olekrf/riceswitcher/internal/config"
+	"github.com/Olekrf/riceswitcher/internal/theme"
+	"github.com/Olekrf/riceswitcher/internal/tui"
 )
 
 const usageText = `riceswitcher — modular theme & wallpaper manager for Sway

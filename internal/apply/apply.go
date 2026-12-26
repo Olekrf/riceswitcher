@@ -8,8 +8,8 @@ import (
 	"os/exec"
 	"strings"
 
-	"riceswitcher/internal/config"
-	"riceswitcher/internal/theme"
+	"github.com/Olekrf/riceswitcher/internal/config"
+	"github.com/Olekrf/riceswitcher/internal/theme"
 )
 
 // Runner executes external CLI tools (swaymsg, makoctl, pkill).

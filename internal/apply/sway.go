@@ -5,8 +5,8 @@ import (
 	"strconv"
 	"strings"
 
-	"riceswitcher/internal/config"
-	"riceswitcher/internal/theme"
+	"github.com/Olekrf/riceswitcher/internal/config"
+	"github.com/Olekrf/riceswitcher/internal/theme"
 )
 
 // RenderSwayTheme formats ~/.config/sway/theme.conf for the given theme.

@@ -9,8 +9,8 @@ import (
 	"strings"
 	"syscall"
 
-	"riceswitcher/internal/config"
-	"riceswitcher/internal/theme"
+	"github.com/Olekrf/riceswitcher/internal/config"
+	"github.com/Olekrf/riceswitcher/internal/theme"
 )
 
 // RenderFootTheme formats ~/.config/foot/theme.ini using the [colors-dark] section

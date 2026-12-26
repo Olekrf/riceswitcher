@@ -6,8 +6,8 @@ import (
 	"os"
 	"strings"
 
-	"riceswitcher/internal/config"
-	"riceswitcher/internal/theme"
+	"github.com/Olekrf/riceswitcher/internal/config"
+	"github.com/Olekrf/riceswitcher/internal/theme"
 )
 
 const gtk3ImportLine = `@import "colors.css";`
