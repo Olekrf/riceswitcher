@@ -16,8 +16,10 @@ jobs:
         with:
           go-version-file: go.mod
 
-      - name: Build static binary
-        run: CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -ldflags="-s -w" -o rice-linux-amd64 .
+      - name: Build static binaries
+        run: |
+            CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -ldflags="-s -w" -o rice-linux-amd64 ./cmd/riceswitcher
+            CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -ldflags="-s -w" -o rice-linux-arm64 ./cmd/riceswitcher
 
       - name: Publish Release
         uses: softprops/action-gh-release@v2
